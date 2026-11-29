@@ -36,11 +36,10 @@
 }
 
 .header-menu-item {
-  
- }
+}
 
 .header-menu-link {
-  padding: 24px 0;
+   padding: 24px 0;
   font-weight: 500;
   font-size: 16px;
   line-height: 150%;
@@ -81,9 +80,11 @@
   display: flex;
   gap: 40px;
   align-items: center;
+ 
 }
 
 .header-contact-info-item {
+  
 }
 
 .header-contact-info-link {
