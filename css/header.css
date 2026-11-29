@@ -64,14 +64,13 @@
 .current::after {
   display: block;
   border-radius: 2px;
-  width: 48px;
+  width: auto;
   height: 4px;
   background: #404bbf;
   content: "";
-  top: 66px;
   left: 0;
   position: absolute;
-  bottom: -1px;
+  bottom: 0;
 }
 
 .header-contact-info {
