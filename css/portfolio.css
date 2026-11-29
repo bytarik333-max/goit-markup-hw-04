@@ -1,0 +1,47 @@
+.porfolio {
+padding: 120px 0 120px 0;
+}
+.portfolio-container{
+
+}
+.portfolio-title {
+  font-size: 36px;
+  line-height: 111%;
+  letter-spacing: 0.02em;
+  text-align: center;
+  color: #2e2f42;
+  text-transform: capitalize;
+  margin-bottom: 72px;
+}
+.porfolio-list {
+display: flex;
+flex-wrap: wrap;
+row-gap: 48px;
+column-gap: 24px;
+}
+.porfolio-item {
+width: calc((100% - 48px) / 3);
+}
+.porfolio-dis {
+  display: block;
+}
+.portfolio-services {
+font-weight: 500;
+font-size: 20px;
+line-height: 1.2;
+letter-spacing: 0.02em;
+color: #2e2f42;
+margin-bottom: 8px;
+}
+.porfolio-sub {
+font-weight: 400;
+font-size: 16px;
+line-height: 1.5;
+letter-spacing: 0.02em;
+color: #434455;
+}
+.portfolio-list-comp{
+padding: 32px 16px;
+border: 1px solid #e7e9fc;
+border-top: none;
+}
