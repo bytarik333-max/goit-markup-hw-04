@@ -1,70 +1,52 @@
-/* Global styles*/
-body{
-font-family: "Roboto", sans-serif;
-color: #434455;
-background-color: #fff;
+body {
+  font-family: "Roboto", sans-serif;
+  color: #434455;
+  background-color: #ffffff;
 }
-h1,h2,h3,h4,h5,h6,p{
-  margin: 0;
-
-}
-ol,
 ul {
-  margin: 0;
-  padding: 0;
   list-style-type: none;
-}
-a{
-    text-decoration: none;
-}
-button{
-    cursor: pointer;
+  margin: 0;
+  padding-left: 0;
 }
 
-.accent{
-   color: #4D5AE5;
+a {
+  text-decoration: none;
 }
 
-.container{
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  margin: 0;
+}
+
+p {
+  margin: 0;
+}
+
+img {
+  display: block;
+}
+
+.container {
   max-width: 1158px;
-  margin: auto;
   padding-left: 15px;
   padding-right: 15px;
-  
-  outline: 2px solid red;
-  outline-offset: -2px;
+  margin: 0 auto;
 }
-.sr-only{
-position: absolute;
-width: 1px;
-height: 1px;
-padding: 0;
-margin: -1px;
-overflow: hidden;
-clip-path: inset(50%);
-white-space: nowrap;
-border-width: 0;
-}
-.logo{
-font-family: "Raleway", sans-serif;
-font-weight: 700;
-font-size: 18px;
-line-height: 1.33;
-letter-spacing: 0.03em;
-text-transform: uppercase;
-color: #2e2f42;
 
-margin-left: 15px;
-margin-right: 76px;
-padding-block: 24px;
-align-items: center;
-}
-.section-title {
-font-family: "Roboto", sans-serif;
-font-weight: 700;
-font-size: 36px;
-line-height: 1.11;
-letter-spacing: 0.02em;
-text-align: center;
-color: #2e2f42;
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  margin: -1px;
+  border: 0;
+  padding: 0;
+
+  white-space: nowrap;
+  clip-path: inset(100%);
+  clip: rect(0 0 0 0);
+  overflow: hidden;
 }
